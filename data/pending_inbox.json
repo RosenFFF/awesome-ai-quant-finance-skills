@@ -1,0 +1,27 @@
+{
+  "last_scan_at": "2026-12-29T04:00:05Z",
+  "reserved_slots": [
+    {
+      "slot_id": "QT-01",
+      "category": "financial-analysis-skills",
+      "topic": "A股/港股/美股三大准则财报自动核对与红旗预警 Skill",
+      "status": "待补充",
+      "notes": "预留 XBRL/PDF 财报自动抽表与财务造假指标检查工具"
+    },
+    {
+      "slot_id": "QT-02",
+      "category": "ai-trading-agents",
+      "topic": "多智能体投研辩论框架（基本面 × 技术面 × 宏观风控）实测",
+      "status": "待补充",
+      "notes": "持续追踪 TradingAgents 等开源项目演进与回测表现"
+    },
+    {
+      "slot_id": "QT-03",
+      "category": "portfolio-risk-ops",
+      "topic": "多资产相关性风险监控与自动化周度净值归因报告",
+      "status": "待补充",
+      "notes": "结合图表生成自动推送净值回撤报表"
+    }
+  ],
+  "auto_discovered": []
+}

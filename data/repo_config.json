@@ -1,0 +1,21 @@
+{
+  "repo_key": "quant",
+  "owner": "RosenFFF",
+  "repo_name": "awesome-ai-quant-finance-skills",
+  "repo_url": "https://github.com/RosenFFF/awesome-ai-quant-finance-skills",
+  "pages_url": "https://rosenfff.github.io/awesome-ai-quant-finance-skills/",
+  "title": "Awesome AI Quant Trading, Financial Research & Valuation Skills",
+  "subtitle": "AI 量化交易、金融投研与财报自动分析全景库：金融数据 API、财报拆解与 DCF 估值 Skills、开源回测引擎、AI Trading Agents、舆情监控与风控合规",
+  "github_description": "AI 量化交易、金融投研与财报自动分析全景库：OpenBB/AKShare 数据源、财报拆解与估值 Skills、Backtrader/VectorBT/Qlib/Freqtrade 回测引擎、AI Trading Agents 与风控指南（含可视化门户与定时更新）",
+  "topics": [
+    "quant-finance",
+    "algorithmic-trading",
+    "financial-analysis",
+    "ai-agents",
+    "openbb",
+    "qlib",
+    "freqtrade",
+    "awesome-list"
+  ],
+  "overview_mermaid": "flowchart LR\n    D[\"多市场数据底座<br>行情 / 财报 / 宏观 / 舆情\"] --> R[\"AI 投研与估值引擎<br>SEC 拆解 / DCF / 因子挖掘\"] --> B[\"策略回测与执行<br>VectorBT / Qlib / Freqtrade\"] --> G[\"风控、归因与合规<br>组合优化 / 仓位控制 / 监控\"]"
+}
